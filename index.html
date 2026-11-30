@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090b11" />
+  <meta name="description" content="Explore algorithms through interactive, step-by-step visualizations." />
+  <title>AlgoVision — DAA Simulator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="AlgoVision home"><span class="brand-mark">A<span>V</span></span><span><b>AlgoVision</b><small>DESIGN & ANALYSIS OF ALGORITHMS</small></span></a>
+      <div class="side-scroll">
+        <button class="nav-item active" data-page="dashboard"><span>⌂</span> Dashboard</button>
+        <div class="nav-label">LEARN</div>
+        <button class="nav-item" data-page="sorting"><span>▥</span> Sorting <i>6</i></button>
+        <button class="nav-item" data-page="searching"><span>⌕</span> Searching <i>2</i></button>
+        <button class="nav-item" data-page="graphs"><span>⌘</span> Graph paths <i>2</i></button>
+        <button class="nav-item" data-page="dynamic"><span>▦</span> Dynamic programming <i>3</i></button>
+        <button class="nav-item" data-page="greedy"><span>◈</span> Greedy algorithms <i>4</i></button>
+        <div class="nav-label">EXPLORE</div>
+        <button class="nav-item" data-page="analyzer"><span>⌁</span> Performance lab</button>
+        <button class="nav-item" data-page="library"><span>▤</span> Algorithm library</button>
+      </div>
+      <div class="sidebar-bottom"><div class="profile"><div class="avatar">AV</div><div><b>Learning mode</b><small>All progress saved locally</small></div><span class="online-dot"></span></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="crumb"><span>WORKSPACE</span><b>/</b><strong id="crumbTitle">Dashboard</strong></div><div class="top-actions"><span class="keyboard-hint">⌘ K</span><button class="icon-btn" id="themeBtn" aria-label="Toggle color theme">◐</button><div class="top-avatar">R</div></div></header>
+      <div id="view" class="view"></div>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
